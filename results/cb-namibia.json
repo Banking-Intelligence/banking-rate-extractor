@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-namibia",
-  "checked_at": "2026-11-29T09:17:22.119718+00:00",
+  "checked_at": "2026-11-30T10:28:25.148692+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "80bef6643380deccc767debfb2762eaca2c2ebb44d46a16e32ddd93124e19394",
+  "fingerprint": "8dcd336b3809bb72ad60d4d422ea650b6864f398020797946a81e7ffa9c31546",
   "source_url": "https://www.bon.com.na/",
   "message": "Central-bank metric is missing or ambiguous: Repo Rate",
   "stage": "parsing",

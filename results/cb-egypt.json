@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-egypt",
-  "checked_at": "2026-11-29T09:17:06.872880+00:00",
+  "checked_at": "2026-11-30T10:28:18.799876+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "e48fc825debf1733aaad7778c071c98c5150547ffb352bfe6711092554470084",
+  "fingerprint": "9307eae59bbd140b4c69f0e726174a10aaf77a541d894e276d2049d33dc25624",
   "source_url": "https://www.cbe.org.eg/en/economic-research/statistics/monthly-interest-rates",
   "message": "Publication retrieved; product/period mapping needs review",
   "retrieval_method": "jina_reader"
