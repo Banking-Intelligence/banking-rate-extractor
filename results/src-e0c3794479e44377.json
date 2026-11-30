@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-e0c3794479e44377",
-  "checked_at": "2026-11-23T11:04:20.503398+00:00",
+  "checked_at": "2026-11-30T12:03:49.232124+00:00",
   "status": "ok",
   "records": [
     {
@@ -85,7 +85,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "7ef46543ebb669816b366061bcb2edef33b7637cc173840627bce66ec0f48c27",
+  "fingerprint": "76ae2790127c06ce3707489a01b136a6e3a085076a4bdafbc732744cd960d184",
   "source_url": "https://bankone.mu/en/tarrifs/",
   "message": "",
   "retrieval_method": "direct_http"

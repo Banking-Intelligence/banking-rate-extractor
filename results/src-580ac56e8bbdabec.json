@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-580ac56e8bbdabec",
-  "checked_at": "2026-11-23T11:04:42.137109+00:00",
+  "checked_at": "2026-11-30T12:04:12.603651+00:00",
   "status": "ok",
   "records": [
     {
@@ -85,7 +85,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "fa930a8c1a3e41ae2fc6c4ff06b24531896b64b9a480095c944bf6f06d0ae29a",
+  "fingerprint": "5132f10ac923b5d13adc181c66475225145563d043fadb7eacd41ae217d9ddf3",
   "source_url": "https://www.ubazambia.com/personal-banking/accounts/uba-savings-account/",
   "message": "",
   "retrieval_method": "direct_http"

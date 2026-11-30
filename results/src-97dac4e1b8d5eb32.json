@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-97dac4e1b8d5eb32",
-  "checked_at": "2026-11-23T11:04:02.172550+00:00",
+  "checked_at": "2026-11-30T12:03:31.552959+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "73d8aaca86f197b1b44ede830a36ab0de9b2c751fcaf1645b92f82b20bba39d9",
+  "fingerprint": "3021f9c495588116d277da938a91673af0fec336b9c8dce784f5747fd29a984e",
   "source_url": "https://www.fnbnamibia.com.na/rates-pricing/accessAfterAFixedPeriod.html",
   "message": "Product row is missing or ambiguous: 3\\ Months",
   "stage": "parsing",

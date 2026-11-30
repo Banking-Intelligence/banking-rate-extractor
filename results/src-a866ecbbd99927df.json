@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-a866ecbbd99927df",
-  "checked_at": "2026-11-23T11:04:20.110050+00:00",
+  "checked_at": "2026-11-30T12:03:48.363147+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "9e50e885c0722b7a64c659ab3e0b0fe5c74301863fbcf1c57024a89d2a294ad0",
+  "fingerprint": "e307f819159f4b04ff6cc1c68f40f2cac3ae40c2c1ce6aecfdbe551cc76c1455",
   "source_url": "https://mcb.mu/rates-fees",
   "message": "Publication wording changed or is ambiguous",
   "stage": "parsing",
