@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-botswana",
-  "checked_at": "2026-12-04T02:29:46.838505+00:00",
+  "checked_at": "2026-12-05T09:42:12.784738+00:00",
   "status": "ok",
   "records": [
     {
@@ -44,7 +44,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "58f5eb8462059f343fe74e0cc19efcf55f44988e34c95b1c576a56c300b654fc",
+  "fingerprint": "300f75f6582d5c47df445030264fe5a4acb092d8ad7056da1b2b6235190943a3",
   "source_url": "https://www.bankofbotswana.bw/",
   "message": "",
   "retrieval_method": "direct_http"
