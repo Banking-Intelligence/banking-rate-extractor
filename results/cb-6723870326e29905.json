@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-6723870326e29905",
-  "checked_at": "2026-12-05T09:41:34.085106+00:00",
+  "checked_at": "2026-12-06T09:22:29.685431+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "450c5a4184cdf56e67ce69210f54558a95085491e17ca644e7471da007cc0389",
+  "fingerprint": "8d2e0cca79c6be238fc26c88086f7aeccc101483e4e68fc4daf2421a2c05b83f",
   "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Rates-on-term-deposits",
   "message": "Term deposit table changed",
   "stage": "parsing",
