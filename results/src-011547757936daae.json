@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source_id": "src-011547757936daae",
-  "checked_at": "2026-11-30T12:03:52.570294+00:00",
+  "checked_at": "2026-12-07T11:56:03.978795+00:00",
   "status": "ok",
   "records": [
     {
       "id": "828fd3846c2bd65d",
       "target": "Mauritius",
-      "rate": 0.0325,
-      "low": 0.0325,
-      "high": 0.0325,
+      "rate": 0.035,
+      "low": 0.035,
+      "high": 0.035,
       "method": "Published rate",
-      "raw": "3.25%",
+      "raw": "3.50%",
       "source_url": "https://www.bcpbank.mu/content/bank-mauritius-template-fees-charges-and-commissions",
-      "evidence": "Savings | 3.25% | n/a | 3.25%",
+      "evidence": "Savings | 3.50% | n/a | 3.50%",
       "status": "Verified bank source",
       "period": "",
       "source_id": "src-011547757936daae",
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "0e3eb5b072f50d0de713e0af2f693d9a79309c453d8806c48ccc4d4d76ea6245",
+  "fingerprint": "dd84a15acf306b0d5edee9444969fbe9ee5b2d9ad1c143acd4951467e29ee5d0",
   "source_url": "https://www.bcpbank.mu/content/bank-mauritius-template-fees-charges-and-commissions",
   "message": "",
   "retrieval_method": "direct_http"

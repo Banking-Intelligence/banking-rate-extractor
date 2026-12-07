@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source_id": "src-826359a55d1fbe8b",
-  "checked_at": "2026-11-30T12:03:51.134395+00:00",
+  "checked_at": "2026-12-07T11:56:02.542889+00:00",
   "status": "ok",
   "records": [
     {
       "id": "3df58c69d7ff81bc",
       "target": "Mauritius",
-      "rate": 0.0335,
-      "low": 0.0335,
-      "high": 0.0335,
+      "rate": 0.036000000000000004,
+      "low": 0.036000000000000004,
+      "high": 0.036000000000000004,
       "method": "Published rate",
-      "raw": "3.35%",
+      "raw": "3.60%",
       "source_url": "https://abcbanking.mu/fees-and-charges/",
-      "evidence": "ABC Savings | 3.35% p.a payable half yearly | N/A | N/A",
+      "evidence": "ABC Savings | 3.60% p.a payable half yearly | N/A | N/A",
       "status": "Verified bank source",
       "period": "",
       "source_id": "src-826359a55d1fbe8b",
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "3cfa769eeae8e40125ace0391abc0a883362245c25972c2ecfc6fa2a9838fb5e",
+  "fingerprint": "33d4320560ea5d6e2d1b126960fb9db1111ae291180069152020c4913c4c5a3b",
   "source_url": "https://abcbanking.mu/fees-and-charges/",
   "message": "",
   "retrieval_method": "direct_http"

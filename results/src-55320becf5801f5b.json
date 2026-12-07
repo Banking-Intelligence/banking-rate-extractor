@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-55320becf5801f5b",
-  "checked_at": "2026-11-30T12:03:13.423279+00:00",
+  "checked_at": "2026-12-07T11:55:19.463045+00:00",
   "status": "ok",
   "records": [
     {
@@ -181,7 +181,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "9aff527f64efec1f7a7c1ed42cd0059c194275769f00f96c31e9ea13afdab105",
+  "fingerprint": "f7eb671161981665d25f6fff088f411057d4e33fd4a5b2bcaa642cfc2cf19665",
   "source_url": "https://diamondtrust.co.tz/account/fixed-deposits",
   "message": "",
   "retrieval_method": "direct_http"

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-03f5f03cf8322000",
-  "checked_at": "2026-11-30T12:04:01.640737+00:00",
+  "checked_at": "2026-12-07T11:56:13.467153+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "70d51ac999ec3de1318c3b9300a75353a098dca950883e9d7e3d1e223384b67b",
+  "fingerprint": "f7e278554ad6b21a557a07728cb9c4052a959bf50532469c96fa7ee42f69bf74",
   "source_url": "https://www.bicici.ci/special-epargne",
   "message": "",
   "retrieval_method": "direct_http"

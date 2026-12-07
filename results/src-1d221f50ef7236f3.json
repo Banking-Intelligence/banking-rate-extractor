@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-1d221f50ef7236f3",
-  "checked_at": "2026-11-30T12:04:09.192829+00:00",
+  "checked_at": "2026-12-07T11:56:19.555009+00:00",
   "status": "ok",
   "records": [
     {
@@ -37,7 +37,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "aabb630af5d339ed4501e67047d4077226ef3bada7f91bb302b7613087ca8d22",
+  "fingerprint": "391fffb3b26f5d0d30558b2b1816169add2ff6d9b55ccba0e4c12768f10b278c",
   "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary",
   "message": "",
   "retrieval_method": "direct_http"

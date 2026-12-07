@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source_id": "src-6db4c18f67255270",
-  "checked_at": "2026-11-30T12:03:51.309650+00:00",
+  "checked_at": "2026-12-07T11:56:02.943461+00:00",
   "status": "ok",
   "records": [
     {
       "id": "6608e6e916f9b6b9",
       "target": "Mauritius",
-      "rate": 0.0365,
-      "low": 0.0365,
-      "high": 0.0365,
+      "rate": 0.039,
+      "low": 0.039,
+      "high": 0.039,
       "method": "Published rate",
-      "raw": "3.65%",
+      "raw": "3.90%",
       "source_url": "https://www.afrasiabank.com/en/about/rates",
-      "evidence": "Savings | 3.65% p.a | n/a | n/a",
+      "evidence": "Savings | 3.90% p.a | n/a | n/a",
       "status": "Verified bank source",
       "period": "",
       "source_id": "src-6db4c18f67255270",
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "ab3c40d7b14aa71fbb7ffeafd77a9a8f590960f051f8de05bed58a0486e79bcf",
+  "fingerprint": "029f33572ed90634a362fa0eab5f6622a3c9a7c42bef4554a99bf04f7730662f",
   "source_url": "https://www.afrasiabank.com/en/about/rates",
   "message": "",
   "retrieval_method": "direct_http"
