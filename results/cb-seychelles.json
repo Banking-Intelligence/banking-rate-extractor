@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-seychelles",
-  "checked_at": "2026-12-08T12:18:55.874499+00:00",
+  "checked_at": "2026-12-09T13:29:13.361643+00:00",
   "status": "ok",
   "records": [
     {
@@ -18,7 +18,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "eb30030a91eeb95be747cdf9a456b44d1652b9242cbf153e1b6efef9c00e5e11",
+  "fingerprint": "02185a3bf990fbd09f9442f0bcd8967b135783eebf8452029793cd6cc90a4662",
   "source_url": "https://www.cbs.sc/",
   "message": "",
   "retrieval_method": "direct_http"
