@@ -1,51 +1,12 @@
 {
   "schema_version": 1,
   "source_id": "cb-botswana",
-  "checked_at": "2026-12-09T13:29:15.395248+00:00",
-  "status": "ok",
-  "records": [
-    {
-      "id": "cb-botswana:mopr",
-      "target": "Botswana CB data",
-      "metric": "Monetary Policy Rate",
-      "value": 0.055,
-      "unit": "%",
-      "period": "October 2026",
-      "bank": "",
-      "scope": "Central-bank published aggregate or policy data",
-      "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 5.50Monetary Policy RateOctober 2026",
-      "status": "Verified official source"
-    },
-    {
-      "id": "cb-botswana:inflation",
-      "target": "Botswana CB data",
-      "metric": "Current Inflation Rate",
-      "value": 0.076,
-      "unit": "%",
-      "period": "October 2026",
-      "bank": "",
-      "scope": "Central-bank published aggregate or policy data",
-      "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 7.6Current Inflation Rate October 2026",
-      "status": "Verified official source"
-    },
-    {
-      "id": "cb-botswana:avg_prime_lending",
-      "target": "Botswana CB data",
-      "metric": "Average Prime Lending Rate",
-      "value": 0.0719,
-      "unit": "%",
-      "period": "October 2026",
-      "bank": "",
-      "scope": "Central-bank published aggregate or policy data",
-      "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 7.19Average Prime Lending RateOctober 2026",
-      "status": "Verified official source"
-    }
-  ],
-  "fingerprint": "21797fe1762ddd466fddd22a79e0fb4f6778288cbe43593b21ec6e44c00b65cc",
+  "checked_at": "2026-12-10T15:56:23.410073+00:00",
+  "status": "review",
+  "records": [],
+  "fingerprint": "a3154dca426d59bd03afab2c436aa7943f787dd46f322c2b2b3f325075fac7d5",
   "source_url": "https://www.bankofbotswana.bw/",
-  "message": "",
-  "retrieval_method": "direct_http"
+  "message": "Central-bank metric is missing or ambiguous: Monetary Policy Rate",
+  "stage": "parsing",
+  "retrieval_method": "jina_reader"
 }
