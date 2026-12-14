@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source_id": "bank-5cfa550f9cc9",
-  "checked_at": "2026-12-07T11:56:27.265100+00:00",
+  "checked_at": "2026-12-14T17:53:08.595968+00:00",
   "status": "ok",
   "records": [
     {
       "id": "84fb22a27adbbaee",
       "target": "Egypt",
-      "rate": 0.0410945,
-      "low": 0.0410945,
-      "high": 0.0410945,
+      "rate": 0.0428548,
+      "low": 0.0428548,
+      "high": 0.0428548,
       "method": "Published rate",
-      "raw": "4.10945%",
+      "raw": "4.28548%",
       "source_url": "https://www.banquemisr.com/-/media/Interest-rates/Interest-Rates-EN.pdf",
-      "evidence": "Term Deposit in foreign currencies | From 500 unit till 25,000 unit in foreign currency | US DOLLAR (USD)                            0.60000%                3.70441%               3.75592%               3.80743%                3.94806%               4.10945%",
+      "evidence": "Term Deposit in foreign currencies | From 500 unit till 25,000 unit in foreign currency | US DOLLAR (USD)                            0.60000%                3.79175%               3.84345%               3.89514%                4.06757%               4.28548%",
       "status": "Verified bank source",
       "period": "",
       "source_id": "bank-5cfa550f9cc9",
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "5624f731d9ccef6ec5aafd285fa5d21e6e4eee58477f58c241d3b06944bfc91d",
+  "fingerprint": "47ba5081af0d5070a387013992096f8e82c6d1e082bbabc1120f5d4e972e385b",
   "source_url": "https://www.banquemisr.com/-/media/Interest-rates/Interest-Rates-EN.pdf",
   "message": "",
   "retrieval_method": "direct_http"
