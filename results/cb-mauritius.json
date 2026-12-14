@@ -1,11 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-mauritius",
-  "checked_at": "2026-12-13T14:56:14.868335+00:00",
-  "status": "review",
+  "checked_at": "2026-12-14T16:16:02.719578+00:00",
+  "status": "failed",
   "records": [],
-  "fingerprint": "e89ea8e0069c8f0d72ab5deb4d1188e145ec2bb2990e357aa5a477133393d2fe",
+  "fingerprint": "",
   "source_url": "https://www.bom.mu/repo-rate",
-  "message": "Publication retrieved; product/period mapping needs review",
-  "retrieval_method": "jina_reader"
+  "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
 }
