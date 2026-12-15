@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-mauritius",
-  "checked_at": "2026-12-14T16:16:02.719578+00:00",
-  "status": "failed",
+  "checked_at": "2026-12-15T20:50:18.408759+00:00",
+  "status": "review",
   "records": [],
   "fingerprint": "",
   "source_url": "https://www.bom.mu/repo-rate",
-  "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  "message": "Retrieval failed by direct HTTP and Jina Reader: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; HTTP Error 401: Unauthorized"
 }

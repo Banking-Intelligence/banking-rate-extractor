@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-botswana",
-  "checked_at": "2026-12-14T16:16:18.961080+00:00",
+  "checked_at": "2026-12-15T20:50:25.832638+00:00",
   "status": "ok",
   "records": [
     {
@@ -10,24 +10,24 @@
       "metric": "Monetary Policy Rate",
       "value": 0.055,
       "unit": "%",
-      "period": "October 2026",
+      "period": "November 2026",
       "bank": "",
       "scope": "Central-bank published aggregate or policy data",
       "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 5.50Monetary Policy RateOctober 2026",
+      "notes": "Home page economic-indicator panel; 5.50Monetary Policy RateNovember 2026",
       "status": "Verified official source"
     },
     {
       "id": "cb-botswana:inflation",
       "target": "Botswana CB data",
       "metric": "Current Inflation Rate",
-      "value": 0.076,
+      "value": 0.092,
       "unit": "%",
-      "period": "October 2026",
+      "period": "November 2026",
       "bank": "",
       "scope": "Central-bank published aggregate or policy data",
       "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 7.6Current Inflation Rate October 2026",
+      "notes": "Home page economic-indicator panel; 9.2Current Inflation Rate November 2026",
       "status": "Verified official source"
     },
     {
@@ -44,7 +44,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "f208ec26809ac1f98cf6e628e7b379a9a4aaeda0e55d7341b337357e8671cf83",
+  "fingerprint": "873eb036fcf21c41ccc3975d39b994e1b7ca8fb48da095b0f61c1a5e13bc98f9",
   "source_url": "https://www.bankofbotswana.bw/",
   "message": "",
   "retrieval_method": "direct_http"

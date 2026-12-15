@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-zambia",
-  "checked_at": "2026-12-14T16:16:25.699461+00:00",
+  "checked_at": "2026-12-15T20:50:34.099514+00:00",
   "status": "ok",
   "records": [
     {
@@ -10,7 +10,7 @@
       "metric": "Overnight interbank interest rate",
       "value": 0.1075,
       "unit": "%",
-      "period": "2026-12-14T13:30:00Z",
+      "period": "2026-12-15T13:30:00Z",
       "bank": "",
       "scope": "Official Bank of Zambia overnight market rates",
       "source_url": "https://www.boz.zm/markets-securities/overnight-interbank-interest-rates",
@@ -31,7 +31,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "ffd8767a69733b85a0ba2b6a50cd78d2be31669cdc486c983dc0ea6455908a70",
+  "fingerprint": "74fd12609159c21361f05c22cb813899fb016432ed05728423e5a067db12d5f5",
   "source_url": "https://www.boz.zm/markets-securities/overnight-interbank-interest-rates",
   "message": "",
   "retrieval_method": "official_json_api"
