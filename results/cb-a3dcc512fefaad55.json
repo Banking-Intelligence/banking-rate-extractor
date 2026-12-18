@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-a3dcc512fefaad55",
-  "checked_at": "2026-12-17T07:41:44.469711+00:00",
+  "checked_at": "2026-12-18T07:03:24.531807+00:00",
   "status": "ok",
   "records": [
     {
@@ -686,7 +686,7 @@
       "metric": "Business (MSME + Trade Finance)",
       "value": 0.166906,
       "unit": "%",
-      "period": "2026-11-11",
+      "period": "2026-12-17",
       "bank": "Development Bank of Kenya Limited",
       "scope": "KBA/CBK portal: indicative bank averages; not specific product offers",
       "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
@@ -697,9 +697,9 @@
       "id": "cb-a3dcc512fefaad55:70857817d6ea63b2",
       "target": "Kenya CB data",
       "metric": "Corporate",
-      "value": 0.16290600000000002,
+      "value": 0.16270600000000002,
       "unit": "%",
-      "period": "2026-11-11",
+      "period": "2026-12-17",
       "bank": "Development Bank of Kenya Limited",
       "scope": "KBA/CBK portal: indicative bank averages; not specific product offers",
       "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
@@ -710,9 +710,9 @@
       "id": "cb-a3dcc512fefaad55:cd797abcf97eb866",
       "target": "Kenya CB data",
       "metric": "Mortgages",
-      "value": 0.167406,
+      "value": 0.166906,
       "unit": "%",
-      "period": "2026-11-11",
+      "period": "2026-12-17",
       "bank": "Development Bank of Kenya Limited",
       "scope": "KBA/CBK portal: indicative bank averages; not specific product offers",
       "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
@@ -723,9 +723,9 @@
       "id": "cb-a3dcc512fefaad55:919847307c811aba",
       "target": "Kenya CB data",
       "metric": "Personal",
-      "value": 0.162806,
+      "value": 0.163406,
       "unit": "%",
-      "period": "2026-11-11",
+      "period": "2026-12-17",
       "bank": "Development Bank of Kenya Limited",
       "scope": "KBA/CBK portal: indicative bank averages; not specific product offers",
       "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
@@ -2423,7 +2423,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "3f9d851992828a27be7c40e2f32e508133be6e39adeac1330b2069ca6c63441d",
+  "fingerprint": "0ab0cf70f0bc62bb602cba96d0154b45944961da747f9c2e7ac7cd133dbacecc",
   "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
   "message": "",
   "retrieval_method": "direct_http"
