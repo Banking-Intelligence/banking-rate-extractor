@@ -1,25 +1,12 @@
 {
   "schema_version": 1,
   "source_id": "cb-seychelles",
-  "checked_at": "2026-12-18T07:04:17.514738+00:00",
-  "status": "ok",
-  "records": [
-    {
-      "id": "cb-seychelles:mpr",
-      "target": "Seychelles CB data",
-      "metric": "Monetary Policy Rate",
-      "value": 0.0175,
-      "unit": "%",
-      "period": "",
-      "bank": "",
-      "scope": "Central-bank published aggregate or policy data",
-      "source_url": "https://www.cbs.sc/",
-      "notes": "Home page policy-rate panel; Monetary Policy Rate : 1.75%",
-      "status": "Verified official source"
-    }
-  ],
-  "fingerprint": "02185a3bf990fbd09f9442f0bcd8967b135783eebf8452029793cd6cc90a4662",
+  "checked_at": "2026-12-19T06:51:56.812026+00:00",
+  "status": "review",
+  "records": [],
+  "fingerprint": "111c6c6adb070a9fdd6bcd18087421e7484d171bc16336e9d421d728bf91c4a1",
   "source_url": "https://www.cbs.sc/",
-  "message": "",
-  "retrieval_method": "direct_http"
+  "message": "Central-bank metric is missing or ambiguous: Monetary Policy Rate",
+  "stage": "parsing",
+  "retrieval_method": "jina_reader"
 }
