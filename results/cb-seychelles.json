@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "source_id": "cb-seychelles",
-  "checked_at": "2026-12-19T06:51:56.812026+00:00",
+  "checked_at": "2026-12-20T06:59:03.503579+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "111c6c6adb070a9fdd6bcd18087421e7484d171bc16336e9d421d728bf91c4a1",
+  "fingerprint": "9a9d8e98a858e86ef86865b0bc2f86214dce651fe8cd7767415ff6d5626bf171",
   "source_url": "https://www.cbs.sc/",
   "message": "Central-bank metric is missing or ambiguous: Monetary Policy Rate",
   "stage": "parsing",
-  "retrieval_method": "jina_reader"
+  "retrieval_method": "direct_http"
 }
