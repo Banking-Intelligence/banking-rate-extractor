@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-ab176418dc9aae1b",
-  "checked_at": "2026-12-14T17:52:57.908262+00:00",
+  "checked_at": "2026-12-21T09:25:59.531235+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "e0abbdf813491fdf114a1486e1d386e375dd25d0a28273ed1a3c35234f84e1fd",
+  "fingerprint": "a86fcee81d53a5e12c18f31fa2d4aba612e205042794615b38e0f35c3f30f281",
   "source_url": "https://www.republicghana.com/products/savings/republic-i-do-account/",
   "message": "",
   "retrieval_method": "direct_http"

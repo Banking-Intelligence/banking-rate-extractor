@@ -1,44 +1,12 @@
 {
   "schema_version": 1,
   "source_id": "src-1d221f50ef7236f3",
-  "checked_at": "2026-12-14T17:52:58.549524+00:00",
-  "status": "ok",
-  "records": [
-    {
-      "id": "5070b06b0edfda8f",
-      "target": "Uganda",
-      "rate": 0.02,
-      "low": 0.02,
-      "high": 0.02,
-      "method": "Published rate",
-      "raw": "2%",
-      "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary",
-      "evidence": "Competitive interest rates of 2% p.a",
-      "status": "Verified bank source",
-      "period": "",
-      "source_id": "src-1d221f50ef7236f3",
-      "effective_date": "",
-      "published_date": ""
-    },
-    {
-      "id": "e998949b48feda40",
-      "target": "Uganda",
-      "rate": 0.18,
-      "low": 0.18,
-      "high": 0.18,
-      "method": "Published rate",
-      "raw": "18%",
-      "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary",
-      "evidence": "5 million unsecured at 18% p.a",
-      "status": "Verified bank source",
-      "period": "",
-      "source_id": "src-1d221f50ef7236f3",
-      "effective_date": "",
-      "published_date": ""
-    }
-  ],
-  "fingerprint": "e3d63661535bf08f506cf3378fcc373f2ddf89e6fed296146f03f34093795b9f",
-  "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary",
-  "message": "",
-  "retrieval_method": "direct_http"
+  "checked_at": "2026-12-21T09:26:00.265482+00:00",
+  "status": "review",
+  "records": [],
+  "fingerprint": "4546a60e4c0a8fe019c39d2a789ceb5cb337a5f5da4f1864d43996045c380026",
+  "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary/4/savings-accounts",
+  "message": "Publication wording changed or is ambiguous",
+  "stage": "parsing",
+  "retrieval_method": "jina_reader"
 }

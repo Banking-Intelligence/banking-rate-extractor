@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-981fab275d20596e",
-  "checked_at": "2026-12-14T17:53:05.959797+00:00",
+  "checked_at": "2026-12-21T09:26:22.125348+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "2146e82b69c6c60621e47901360b0632dcdc5f6da83ea808a8c51fea1dfbefd8",
+  "fingerprint": "a262bd0e956a40a8dcb7b3f63dc80ecfab58965d9996fd1793d4179d15587b34",
   "source_url": "https://www.cfgbank.com/particuliers/notre-offre/epargne/le-compte-sur-carnet/",
   "message": "",
   "retrieval_method": "direct_http"

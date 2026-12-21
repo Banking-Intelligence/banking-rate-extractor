@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-b0673db44f87164a",
-  "checked_at": "2026-12-14T17:52:36.847618+00:00",
+  "checked_at": "2026-12-21T09:25:44.922321+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "9ef5256051bade47b3d4c152bb168e5a8aa7ce8746722d15dc07780f14a2707c",
+  "fingerprint": "a6c71f214de92094484071b39499f931eec3ea3d9a8d6a56cb46d3dd6202d74b",
   "source_url": "https://maubank.mu/news/2026/communique-changes-in-interest-rates/",
   "message": "",
   "retrieval_method": "direct_http"

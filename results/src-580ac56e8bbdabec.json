@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-580ac56e8bbdabec",
-  "checked_at": "2026-12-14T17:53:01.776279+00:00",
+  "checked_at": "2026-12-21T09:26:19.024481+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "12f9b42f13ad838bdcafe74ebbdac04760459733bb71389402c751d715de9bce",
+  "fingerprint": "88fe9e0b20280e497149f76077a558fd724ac105f3e8f771ec89cd42b22949fa",
   "source_url": "https://www.ubazambia.com/personal-banking/savings-accounts/",
   "message": "Publication wording changed or is ambiguous",
   "stage": "parsing",

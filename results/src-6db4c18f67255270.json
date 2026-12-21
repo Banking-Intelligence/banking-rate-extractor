@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-6db4c18f67255270",
-  "checked_at": "2026-12-14T17:52:38.374912+00:00",
+  "checked_at": "2026-12-21T09:25:46.512585+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "029f33572ed90634a362fa0eab5f6622a3c9a7c42bef4554a99bf04f7730662f",
+  "fingerprint": "f92a1c781596115806b588f33aba7a036df56a9c7b3b0bf52878297a7b09cb2e",
   "source_url": "https://www.afrasiabank.com/en/about/rates",
   "message": "",
   "retrieval_method": "direct_http"

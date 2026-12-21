@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-826359a55d1fbe8b",
-  "checked_at": "2026-12-14T17:52:37.938341+00:00",
+  "checked_at": "2026-12-21T09:25:45.872826+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "f1ff3ccc2332adaeb197a8a8eeff8fcda990bef62ed7b5cf843ae56af2c966cc",
+  "fingerprint": "e29f2de583103016a3817e3903c86d08a919b00554a74ccd2d3f5c8bd1fec1f9",
   "source_url": "https://abcbanking.mu/fees-and-charges/",
   "message": "",
   "retrieval_method": "direct_http"

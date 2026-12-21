@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-011547757936daae",
-  "checked_at": "2026-12-14T17:52:39.250098+00:00",
+  "checked_at": "2026-12-21T09:25:47.428539+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "5b4f1ef804758453d5a8ea9162fe88624cf08e0e5cd2a8d2e1174ee7a8133c7e",
+  "fingerprint": "2d558f8ded3a27488585947a3d776c3fee55e17a8b772db5b9969ebe37ada28a",
   "source_url": "https://www.bcpbank.mu/content/bank-mauritius-template-fees-charges-and-commissions",
   "message": "",
   "retrieval_method": "direct_http"

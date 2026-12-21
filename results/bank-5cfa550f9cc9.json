@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "bank-5cfa550f9cc9",
-  "checked_at": "2026-12-14T17:53:08.595968+00:00",
+  "checked_at": "2026-12-21T09:26:25.861396+00:00",
   "status": "ok",
   "records": [
     {
@@ -21,7 +21,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "47ba5081af0d5070a387013992096f8e82c6d1e082bbabc1120f5d4e972e385b",
+  "fingerprint": "637a3a7675ea1acbe6785b771bbbc9d5aca6607be4ee04e1e57fedfd1120571f",
   "source_url": "https://www.banquemisr.com/-/media/Interest-rates/Interest-Rates-EN.pdf",
   "message": "",
   "retrieval_method": "direct_http"
