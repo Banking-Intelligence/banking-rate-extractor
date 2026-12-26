@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-mauritius",
-  "checked_at": "2026-12-25T08:00:07.570711+00:00",
+  "checked_at": "2026-12-26T07:44:05.974849+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "37177767c98d4af8f5ead94574f8c81c0430cf5e0b876642b4c064fdedbe875e",
+  "fingerprint": "5c90bd51c4f5ded1bd0d884a85d2b26f550e21bf5d8b7c737521302d8842f026",
   "source_url": "https://www.bom.mu/repo-rate",
   "message": "Publication retrieved; product/period mapping needs review",
   "retrieval_method": "jina_reader"
