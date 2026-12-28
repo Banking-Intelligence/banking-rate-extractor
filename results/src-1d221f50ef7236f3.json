@@ -1,12 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-1d221f50ef7236f3",
-  "checked_at": "2026-12-21T09:26:00.265482+00:00",
+  "checked_at": "2026-12-28T10:09:25.748200+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "4546a60e4c0a8fe019c39d2a789ceb5cb337a5f5da4f1864d43996045c380026",
+  "fingerprint": "",
   "source_url": "https://www.centenarybank.co.ug/product-details/cente-supawoman-individual-savings-account-ordinary/4/savings-accounts",
-  "message": "Publication wording changed or is ambiguous",
-  "stage": "parsing",
-  "retrieval_method": "jina_reader"
+  "message": "Retrieval failed by direct HTTP and Jina Reader: Remote end closed connection without response; HTTP Error 401: Unauthorized"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "src-01f4a26b62fba636",
-  "checked_at": "2026-12-21T09:24:59.723215+00:00",
+  "checked_at": "2026-12-28T10:08:31.242298+00:00",
   "status": "ok",
   "records": [
     {
@@ -485,7 +485,7 @@
       "published_date": ""
     }
   ],
-  "fingerprint": "08ce8a8312f45ef32e8590456dc33a92e90d668e9c145718859a4e123b203c28",
+  "fingerprint": "a5638546edf8dda2c7c14c1fc0503890ca5342f4a334e983efb83c4786a11eda",
   "source_url": "https://www.sc.com/ke/deposits/fixed/?intcid=p-p-fixed-deposits",
   "message": "",
   "retrieval_method": "direct_http"

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-5882f5135bf84b65",
-  "checked_at": "2026-12-21T09:25:10.165828+00:00",
+  "checked_at": "2026-12-28T10:08:34.012328+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "1978945f7944e7d39afbe6edd06c3c225424cbdf75025f5ee01c3fff24abe023",
+  "fingerprint": "9756c5bca04c5531667e0a50c551c0f676def14dd20d3fda324ddbf74fd015fd",
   "source_url": "https://www.fnbnamibia.com.na/rates-pricing/accessImmediately.html",
   "message": "Product row is missing or ambiguous: N\\$0\\ \\-\\ 4\\ 999",
   "stage": "parsing",

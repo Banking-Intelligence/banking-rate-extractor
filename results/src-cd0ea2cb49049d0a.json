@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "src-cd0ea2cb49049d0a",
-  "checked_at": "2026-12-21T09:25:50.935884+00:00",
+  "checked_at": "2026-12-28T10:09:15.025353+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "8f88b02f3c1e558a64f7f5d8a7d6bcf2af8b21cdd0b2e13aa885565232f2e14b",
+  "fingerprint": "63a6fcbcecb673e92805cb7f686d48b11d71c945c5b65427bbd09dcfd9b7865e",
   "source_url": "https://banking.sbmgroup.mu/individual/interest-rates",
   "message": "Product row is missing or ambiguous: 12\\ Months",
   "stage": "parsing",

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source_id": "src-03f5f03cf8322000",
-  "checked_at": "2026-12-21T09:25:56.082797+00:00",
+  "checked_at": "2026-12-28T10:09:21.122023+00:00",
   "status": "review",
   "records": [],
   "fingerprint": "e85897967570335ebb190055f15f63ed0b3e22aabd134390b1c487c67c935099",
-  "source_url": "https://bicici.ci/",
+  "source_url": "https://www.bicici.ci/special-epargne",
   "message": "Publication wording changed or is ambiguous",
   "stage": "parsing",
   "retrieval_method": "direct_http"
