@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-a3dcc512fefaad55",
-  "checked_at": "2026-12-27T07:41:23.905084+00:00",
+  "checked_at": "2026-12-28T08:44:09.946996+00:00",
   "status": "ok",
   "records": [
     {
@@ -2423,7 +2423,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "e29e32940eecb631f6168f515ef85ee0dce643778029bcd4ab813630ad335ee5",
+  "fingerprint": "2a0a64dd6729f7e84f3cd1eaca482970b1883ba80bb1e6528e7e1e544c7a51a3",
   "source_url": "https://www.costofcredit.co.ke/site/interest-rate",
   "message": "",
   "retrieval_method": "direct_http"
