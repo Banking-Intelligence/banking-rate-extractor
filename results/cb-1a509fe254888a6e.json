@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_id": "cb-1a509fe254888a6e",
-  "checked_at": "2026-12-29T08:46:19.905374+00:00",
+  "checked_at": "2026-12-30T08:26:52.102226+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "c05720434f97979e2f5e44805cd39e3f0a301d9770f9ada54cd615eaa4642b59",
+  "fingerprint": "214f5c0065eb7dd798d20f1e0fa57fed0915dcecbc76b29861a07b5f4ddd49c6",
   "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
   "message": "Lending table changed",
   "stage": "parsing",

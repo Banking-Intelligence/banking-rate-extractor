@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "cb-botswana",
-  "checked_at": "2026-12-29T08:47:48.068756+00:00",
+  "checked_at": "2026-12-30T08:28:11.174560+00:00",
   "status": "ok",
   "records": [
     {
@@ -10,11 +10,11 @@
       "metric": "Monetary Policy Rate",
       "value": 0.055,
       "unit": "%",
-      "period": "November 2026",
+      "period": "December 2026",
       "bank": "",
       "scope": "Central-bank published aggregate or policy data",
       "source_url": "https://www.bankofbotswana.bw/",
-      "notes": "Home page economic-indicator panel; 5.50Monetary Policy RateNovember 2026",
+      "notes": "Home page economic-indicator panel; 5.50Monetary Policy RateDecember 2026",
       "status": "Verified official source"
     },
     {
@@ -44,7 +44,7 @@
       "status": "Verified official source"
     }
   ],
-  "fingerprint": "9b7d83dfca3bb4068463b13a48cf70f438e9e6c73f0cd31e817cbe01c8c30b9b",
+  "fingerprint": "919f9921592dc1bcc8e5942f8b2eaee7c2f8e98f98aa066f870af10871a0fd97",
   "source_url": "https://www.bankofbotswana.bw/",
   "message": "",
   "retrieval_method": "direct_http"
