@@ -1,12 +1,77 @@
 {
   "schema_version": 1,
   "source_id": "cb-1a509fe254888a6e",
-  "checked_at": "2026-12-30T08:26:52.102226+00:00",
-  "status": "review",
-  "records": [],
-  "fingerprint": "214f5c0065eb7dd798d20f1e0fa57fed0915dcecbc76b29861a07b5f4ddd49c6",
+  "checked_at": "2026-12-31T08:29:47.846207+00:00",
+  "status": "ok",
+  "records": [
+    {
+      "id": "cb-1a509fe254888a6e:fcee388f05d9",
+      "target": "Morocco CB data",
+      "metric": "Lending rates",
+      "value": 0.045700000000000005,
+      "unit": "%",
+      "period": "Q3-2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
+      "notes": "Published 05 November 2026",
+      "status": "Verified official source"
+    },
+    {
+      "id": "cb-1a509fe254888a6e:5ad4095fb7eb",
+      "target": "Morocco CB data",
+      "metric": "Accounts receivable and cash loans",
+      "value": 0.043899999999999995,
+      "unit": "%",
+      "period": "Q3-2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
+      "notes": "Published 05 November 2026",
+      "status": "Verified official source"
+    },
+    {
+      "id": "cb-1a509fe254888a6e:a3dbdd0c93c0",
+      "target": "Morocco CB data",
+      "metric": "Equipment loans",
+      "value": 0.0452,
+      "unit": "%",
+      "period": "Q3-2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
+      "notes": "Published 05 November 2026",
+      "status": "Verified official source"
+    },
+    {
+      "id": "cb-1a509fe254888a6e:2f8833fce544",
+      "target": "Morocco CB data",
+      "metric": "Mortgage",
+      "value": 0.0499,
+      "unit": "%",
+      "period": "Q3-2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
+      "notes": "Published 05 November 2026",
+      "status": "Verified official source"
+    },
+    {
+      "id": "cb-1a509fe254888a6e:bbf33e0ed819",
+      "target": "Morocco CB data",
+      "metric": "Consumer credit",
+      "value": 0.0668,
+      "unit": "%",
+      "period": "Q3-2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
+      "notes": "Published 05 November 2026",
+      "status": "Verified official source"
+    }
+  ],
+  "fingerprint": "66fd6a172aa9e4e7dcc5575ac42096123aa07e46f828d415fdd22f5f0e941a8f",
   "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Lending-rates",
-  "message": "Lending table changed",
-  "stage": "parsing",
-  "retrieval_method": "jina_reader"
+  "message": "",
+  "retrieval_method": "direct_http"
 }

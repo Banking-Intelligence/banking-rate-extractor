@@ -1,12 +1,38 @@
 {
   "schema_version": 1,
   "source_id": "cb-6723870326e29905",
-  "checked_at": "2026-12-30T08:26:39.196137+00:00",
-  "status": "review",
-  "records": [],
-  "fingerprint": "dab2c63c49cc2fba46ebeebe128d91ee435559885d011d9efc156a1f926c5cff",
+  "checked_at": "2026-12-31T08:29:45.280213+00:00",
+  "status": "ok",
+  "records": [
+    {
+      "id": "cb-6723870326e29905:6",
+      "target": "Morocco CB data",
+      "metric": "6-month term deposits weighted average",
+      "value": 0.023,
+      "unit": "%",
+      "period": "November - 2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Rates-on-term-deposits",
+      "notes": "",
+      "status": "Verified official source"
+    },
+    {
+      "id": "cb-6723870326e29905:12",
+      "target": "Morocco CB data",
+      "metric": "12-month term deposits weighted average",
+      "value": 0.027200000000000002,
+      "unit": "%",
+      "period": "November - 2026",
+      "bank": "",
+      "scope": "Central-bank published aggregate or policy data",
+      "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Rates-on-term-deposits",
+      "notes": "",
+      "status": "Verified official source"
+    }
+  ],
+  "fingerprint": "2d2ec9dde063233f3fa65922d8bd907ecc163741e1a12add63253d1eab1d94c2",
   "source_url": "https://www.bkam.ma/en/Statistics/Interest-rate/Rates-on-term-deposits",
-  "message": "Term deposit table changed",
-  "stage": "parsing",
-  "retrieval_method": "jina_reader"
+  "message": "",
+  "retrieval_method": "direct_http"
 }
