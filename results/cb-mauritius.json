@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "source_id": "cb-mauritius",
-  "checked_at": "2026-12-31T08:30:17.003073+00:00",
+  "checked_at": "2027-01-01T08:52:05.537248+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "",
+  "fingerprint": "bfd2052ec23f51f5c0e3454e873b9a3c6eed7374bf759853cc54069ba5ce7c36",
   "source_url": "https://www.bom.mu/repo-rate",
-  "message": "Retrieval failed by direct HTTP and Jina Reader: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>; HTTP Error 401: Unauthorized"
+  "message": "Publication retrieved; product/period mapping needs review",
+  "retrieval_method": "jina_reader"
 }

@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "source_id": "cb-egypt",
-  "checked_at": "2026-12-31T08:30:15.964553+00:00",
+  "checked_at": "2027-01-01T08:52:01.244252+00:00",
   "status": "review",
   "records": [],
-  "fingerprint": "",
+  "fingerprint": "f59eafe6c4b162a84bb8cb2a1e7147c04a31676a04a197589eb9c7efed3f4e50",
   "source_url": "https://www.cbe.org.eg/en/economic-research/statistics/monthly-interest-rates",
-  "message": "Retrieval failed by direct HTTP and Jina Reader: Publisher requires interactive access; HTTP Error 401: Unauthorized"
+  "message": "Publication retrieved; product/period mapping needs review",
+  "retrieval_method": "jina_reader"
 }
